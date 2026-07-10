@@ -1,0 +1,17 @@
+Restaurant Name:
+Food Paradise
+
+Address:
+Main Boulevard, Lahore
+
+Opening Hours:
+10:00 AM - 11:00 PM
+
+Phone:
++92-300-1234567
+
+Payment Methods:
+Cash
+Credit Card
+JazzCash
+EasyPaisa
