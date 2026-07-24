@@ -125,13 +125,6 @@ python create_vector_db.py
 streamlit run app.py
 ```
 
----
-
-## Screenshots
-
-(Add your screenshots here)
-
----
 
 ## Future Improvements
 
